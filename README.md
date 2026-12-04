@@ -97,8 +97,17 @@ Reports can be previewed, opened in a new window, and printed.
 ## Project Structure
 information
 
-mother repo
+My library management system originated as a university project and has since evolved into an open-source initiative. The original repository contains 24 commits, reflecting its previous development history, and I am currently working on modernizing and improving the system.
+
+The project aims to help schools, small libraries, and educational institutions, particularly in the Philippines, that have limited budgets for commercial library management software. It provides tools for managing books, members, borrowing, inventory, and reporting.
+
+Although community adoption is still in its early stages, my goal is to make the system more reliable, accessible, and freely available to institutions and developers worldwide.
+
+Original repository:
 https://github.com/xdatsec/Library-Management-System-Files
+
+Current repository:
+https://github.com/xdatsec/Library-ManageMent-System
 
 ```text
 CHMSU-LMS/
