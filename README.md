@@ -95,6 +95,10 @@ Reports can be previewed, opened in a new window, and printed.
 ## Setup
 - You need Xaamp to setup this and import the db from the folder
 ## Project Structure
+information
+
+mother repo
+https://github.com/xdatsec/Library-Management-System-Files
 
 ```text
 CHMSU-LMS/
